@@ -16,7 +16,7 @@ jobs:
         with:
           node-version: "22"
       - name: Build
-        run: "npx -y github:qbju/h4rp . www"
+        run: "npx -y github:qbju/h4rp ./public ./www"
       - name: Publish h4rp.surge.sh
         run: |
           npx -y surge@0.58.1 "www" "h4rp.surge.sh"
