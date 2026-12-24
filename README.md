@@ -1,6 +1,6 @@
 # h4rp-example
 
-A small, opinionated showcase site for [Harp](https://github.com/qbju/h4rp).
+A small, opinionated showcase site for [h4rp](https://github.com/qbju/h4rp).
 
 ## Run locally
 
