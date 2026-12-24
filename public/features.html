@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="Explore Harp's server, preprocessing, templates and static build features.">
+  <title>Features — h4rp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="/" aria-label="Harp home"><span class="brand-mark">h</span><span>h4rp<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation">
+      <a  href="/about">About</a>
+      <a aria-current="page" href="/features">Features</a>
+      <a  href="/docs">Docs</a>
+      <a  href="/examples">Examples</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/qbju/h4rp" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="page-main">
+
+    <section class="page-hero wrap"><div class="section-kicker">02 — CAPABILITIES</div><div class="page-hero-grid"><div><h1>Only the parts<br>you <em>actually need.</em></h1></div><p>A compact set of useful primitives: serve, preprocess, compose and build. No project-specific configuration file required.</p></div><div class="page-meta"><span>DEV SERVER</span><span>PREPROCESSORS</span><span>STATIC BUILD</span></div></section>
+    <section class="section wrap page-content"><div class="section-kicker">THE TOOLBOX</div><div class="detail-grid">
+      <article class="detail-card"><span class="detail-index">01 / LOCAL DEVELOPMENT</span><div class="detail-symbol">⌘</div><h2>Run a local server.</h2><p>Point Harp at your source directory. It serves your project on port 9000 by default, with clean URLs and optional Server-Sent Events live reload.</p><code>harp ./public --reload</code></article>
+      <article class="detail-card"><span class="detail-index">02 / PREPROCESSING</span><div class="detail-symbol">⇢</div><h2>Write in your format.</h2><p>Use EJS or Jade templates, Sass or SCSS, Less, Stylus, TypeScript, JSX, CoffeeScript and Markdown source files.</p><a class="text-link" href="/docs#preprocessors">See supported formats ↗</a></article>
+      <article class="detail-card"><span class="detail-index">03 / COMPOSITION</span><div class="detail-symbol">▤</div><h2>Reuse page structure.</h2><p>Layouts, partials, metadata and global data objects help keep multi-page sites consistent without introducing a client-side app.</p></article>
+      <article class="detail-card"><span class="detail-index">04 / PRODUCTION</span><div class="detail-symbol">↗</div><h2>Build static files.</h2><p>Compile your project to HTML, CSS and JavaScript. The output can be deployed to static hosting providers without a Harp runtime.</p><code>harp ./public ./dist</code></article>
+    </div></section>
+    <section class="section page-band"><div class="wrap band-grid"><div><div class="section-kicker">A SMALLER DEFAULT</div><h2>No config<br>to <em>maintain.</em></h2></div><p class="band-copy">Harp aims to keep the distance between source and output short. Add complexity when your project needs it — not because the toolchain expects it.</p></div></section>
+    <section class="section wrap"><div class="closing-card"><span class="section-kicker">PUT IT TO WORK</span><h2>Start with<br><em>one command.</em></h2><a class="button button-primary" href="/docs">Quick start <span>→</span></a></div></section>
+
+  </main>
+  <footer class="footer wrap"><a class="brand" href="/"><span class="brand-mark">h</span><span>h4rp<span class="brand-dot">.</span></span></a><span>A little less tooling. A lot more web.</span><span>BUILT WITH HARP · 2026</span></footer>
+</body>
+</html>
