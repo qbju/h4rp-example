@@ -20,6 +20,16 @@ npx harp ./public ./dist
 
 Deploy the generated `dist/` directory to any static host.
 
+## Pages
+
+- `/` — overview and quick start
+- `/about` — project overview
+- `/features` — capabilities
+- `/docs` — quick start and CLI reference
+- `/examples` — starter project ideas
+- `/philosophy` — design principles
+- `/faq` — common questions
+
 ## What this example demonstrates
 
 - A hand-written HTML page with semantic landmarks
