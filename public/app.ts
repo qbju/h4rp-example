@@ -1,19 +1,23 @@
-const copyButton = document.querySelector<HTMLButtonElement>("[data-copy]");
+const copyButtons = document.querySelectorAll<HTMLButtonElement>("[data-copy]");
 
-copyButton?.addEventListener("click", async () => {
-  const value = copyButton.dataset.copy;
-  if (!value) return;
+copyButtons.forEach((copyButton) => {
+  const originalLabel = "コピー ⧉";
 
-  try {
-    await navigator.clipboard.writeText(value);
-    copyButton.textContent = "COPIED ✓";
-  } catch {
-    copyButton.textContent = "SELECT COMMAND";
-  }
+  copyButton.addEventListener("click", async () => {
+    const value = copyButton.dataset.copy;
+    if (!value) return;
 
-  window.setTimeout(() => {
-    copyButton.textContent = "COPY ⧉";
-  }, 1800);
+    try {
+      await navigator.clipboard.writeText(value);
+      copyButton.textContent = "コピーしました ✓";
+    } catch {
+      copyButton.textContent = "コピーできません";
+    }
+
+    window.setTimeout(() => {
+      copyButton.textContent = originalLabel;
+    }, 1800);
+  });
 });
 
 const revealTargets = document.querySelectorAll<HTMLElement>(".feature-card");
