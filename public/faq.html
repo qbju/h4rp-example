@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="Frequently asked questions about Harp and static website builds.">
+  <title>FAQ — h4rp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="/" aria-label="Harp home"><span class="brand-mark">h</span><span>h4rp<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation">
+      <a  href="/about">About</a>
+      <a  href="/features">Features</a>
+      <a aria-current="page" href="/docs">Docs</a>
+      <a  href="/examples">Examples</a>
+    </nav>
+    <a class="nav-cta" href="https://github.com/qbju/h4rp" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main class="page-main">
+
+    <section class="page-hero wrap"><div class="section-kicker">06 — GOOD QUESTIONS</div><div class="page-hero-grid"><div><h1>Quick answers.<br><em>No ceremony.</em></h1></div><p>A few useful things to know before you add Harp to a project.</p></div></section>
+    <section class="section wrap faq-list">
+      <article><span>01</span><div><h2>Is Harp a frontend framework?</h2><p>No. Harp is a development server, generator and bundler. It can preprocess source files and produce static assets, but it does not require a client-side framework or runtime.</p></div></article>
+      <article><span>02</span><div><h2>Do I need a configuration file?</h2><p>No project-specific configuration is required for the basic workflow. Point Harp at a source directory to start serving it.</p></div></article>
+      <article><span>03</span><div><h2>Can I deploy to static hosting?</h2><p>Yes. Build your project to a destination directory and deploy the generated files to a static host such as Surge, GitHub Pages or any ordinary web server.</p></div></article>
+      <article><span>04</span><div><h2>Does it support multiple pages?</h2><p>Yes. Put multiple HTML or template files in your source directory. Harp can also use layouts and partials to share common page structure.</p></div></article>
+      <article><span>05</span><div><h2>What does live reload do?</h2><p>The <code>--reload</code> option adds a small Server-Sent Events client during development so the browser can reload when project files change.</p></div></article>
+      <article><span>06</span><div><h2>Can I use it with an existing project?</h2><p>Usually, yes. Try pointing Harp at the directory containing your site's source files. For advanced setups, check the current README and supported input formats.</p></div></article>
+    </section>
+    <section class="section wrap"><div class="closing-card"><span class="section-kicker">STILL CURIOUS?</span><h2>The source is<br><em>the best manual.</em></h2><a class="button button-primary" href="https://github.com/qbju/h4rp" target="_blank" rel="noreferrer">Open GitHub <span>↗</span></a></div></section>
+
+  </main>
+  <footer class="footer wrap"><a class="brand" href="/"><span class="brand-mark">h</span><span>h4rp<span class="brand-dot">.</span></span></a><span>A little less tooling. A lot more web.</span><span>BUILT WITH HARP · 2026</span></footer>
+</body>
+</html>
